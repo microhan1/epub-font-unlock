@@ -19,6 +19,7 @@
 pip install -r requirements.txt
 python main.py
 ```
+- **构建 exe**：运行 `build.bat`，它以 `--onefile --windowed --splash assets/splash.png` 调用 PyInstaller，生成 `dist\epub-font-unlock.exe`。启动时短暂显示的图片是 `assets/splash.png`（可用 `python docs/make_splash.py` 重新绘制）。
 
 ## 使用方法
 

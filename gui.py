@@ -816,5 +816,22 @@ class App:
         self.root.mainloop()
 
 
+def close_splash() -> None:
+    """Take down the picture the exe shows while PyInstaller unpacks it
+    (build.bat --splash). Run from source there is no pyi_splash module and
+    nothing happens; a failing close must not take the program with it."""
+    try:
+        import pyi_splash  # type: ignore[import-not-found]
+
+        pyi_splash.close()
+    except Exception:
+        pass
+
+
 def launch(initial_files: list[str] | None = None) -> None:
-    App(initial_files).mainloop()
+    try:
+        app = App(initial_files)
+        app.root.update()  # the window is fully drawn before the picture goes
+    finally:
+        close_splash()  # also when the window failed: its error must not hide behind the picture
+    app.mainloop()

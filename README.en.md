@@ -19,6 +19,7 @@ The same reader setting (Malgun Gothic, 21px, line spacing 2.0) applied to both 
 pip install -r requirements.txt
 python main.py
 ```
+- **Building the exe**: `build.bat` runs PyInstaller with `--onefile --windowed --splash assets/splash.png` and writes `dist\epub-font-unlock.exe`. The picture shown while it starts is `assets/splash.png` (redrawn with `python docs/make_splash.py`).
 
 ## Usage
 

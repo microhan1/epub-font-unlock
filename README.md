@@ -19,6 +19,7 @@ EPUB 안에 고정된 글꼴·글자 크기·줄간격을 지워, 리디페이�
 pip install -r requirements.txt
 python main.py
 ```
+- **exe 빌드**: `build.bat`. PyInstaller `--onefile --windowed --splash assets/splash.png` 로 `dist\epub-font-unlock.exe` 를 만듭니다. 켜는 동안 잠깐 보이는 시작 그림이 `assets/splash.png` 입니다(`python docs/make_splash.py` 로 다시 그림).
 
 ## 사용법
 

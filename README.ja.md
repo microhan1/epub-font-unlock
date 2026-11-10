@@ -19,6 +19,7 @@ EPUBに固定されたフォント・文字サイズ・行間を取り除き、�
 pip install -r requirements.txt
 python main.py
 ```
+- **exe のビルド**: `build.bat` が PyInstaller を `--onefile --windowed --splash assets/splash.png` で実行し、`dist\epub-font-unlock.exe` を作ります。起動中に少しのあいだ表示される画像が `assets/splash.png` です（`python docs/make_splash.py` で描き直せます）。
 
 ## 使い方
 
