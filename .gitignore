@@ -27,3 +27,10 @@ settings.json
 *_unlocked.epub
 *_unlocked(*).epub
 samples/*_unlocked*.epub
+
+# 문서는 git 에 올리지 않는다 (2026-11-20 사장님)
+docs/**/*.md
+docs/**/*.docx
+docs/**/*.txt
+docs/**/*.json
+docs/**/*.pdf
