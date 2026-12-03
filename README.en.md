@@ -6,7 +6,7 @@ Removes hard-coded fonts, font sizes and line spacing from EPUB files so the fon
 
 > **DRM-protected EPUBs are not processed.** Most books bought from a store are. This tool neither removes nor works around DRM; it reports the file and skips it. Font **obfuscation**, which Sigil and InDesign apply when they embed a font, is not DRM, so those books are processed.
 
-![Before and after](docs/before_after.png)
+![Before and after](assets/before_after.png)
 
 The same reader setting (Malgun Gothic, 21px, line spacing 2.0) applied to both sides. On the left the book's own CSS wins and the setting does nothing; on the right it gets through. The heading stays proportionally larger than the body text in both. Rendered from `samples/sample_epub2.epub` actually run through the tool; rebuild it with `python docs/make_before_after.py`.
 

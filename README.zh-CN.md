@@ -6,7 +6,7 @@
 
 > **不处理有 DRM 保护的 EPUB。** 在书店购买的书大多如此。本工具既不破解也不绕过 DRM，只会提示并跳过。不过 Sigil、InDesign 嵌入字体时使用的**字体混淆**不属于 DRM，这类书会正常处理。
 
-![处理前后](docs/before_after.png)
+![处理前后](assets/before_after.png)
 
 两侧应用了完全相同的阅读器设置（맑은 고딕 · 21px · 行距 2.0）。左侧书中的 CSS 占了上风，设置不起作用；右侧设置则正常生效。标题比正文大的比例在两侧都保留了下来。该图由 `samples/sample_epub2.epub` 实际处理后渲染而成，可用 `python docs/make_before_after.py` 重新生成。
 
